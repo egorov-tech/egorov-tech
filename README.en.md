@@ -1,6 +1,6 @@
 # Artem Egorov
 
-Frontend Developer / AI-assisted Web Developer. Saint Petersburg, Russia. Remote, hybrid or on-site in the city. [Русский](README.md)
+Frontend Developer. Saint Petersburg, Russia. Remote, hybrid or on-site in the city. [Русский](README.md)
 
 I work with a project manager on an ERP application for a manufacturer: shop floor tasks on a phone, materials tracking and as-built documentation. I also run my own paid subscription service.
 
