@@ -1,10 +1,12 @@
 # Artem Egorov
 
-Frontend Developer. Saint Petersburg, Russia. Remote, hybrid or on-site in the city. [Русский](README.md)
+Product Engineer, AI-first development. Saint Petersburg, Russia. Remote, hybrid or on-site in the city. [Русский](README.md)
 
-I work with a project manager on an ERP application for a manufacturer: shop floor tasks on a phone, materials tracking and as-built documentation. I also run my own paid subscription service.
+I turn manual workflows into web products. I learn how people work today, then design, build, launch and support the solution. I write code with Claude Code and Codex and take responsibility for the result.
 
-Before web development I was a production engineer, so I start with how people work today and where they lose time. I spent over three years building interfaces at TutorPlace, Weeek and a studio. At TutorPlace I was a lead specialist and mentor on the web production team.
+I currently work with a project manager on an ERP for a manufacturer, used by 50+ employees every day, and run my own paid subscription service.
+
+I used to be a production engineer. I then spent over three years building interfaces at TutorPlace, Weeek and a web studio. At TutorPlace I was a lead specialist and mentor on the web production team.
 
 ## Projects
 
