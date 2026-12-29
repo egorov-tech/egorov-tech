@@ -10,40 +10,44 @@ Product Engineer, AI-first разработка. Санкт-Петербург, 
 
 ## Проекты
 
+«Пролёт» и «Отметка» выросли из рабочих систем: ERP для производства и пилота у генподрядчика промышленной стройки. Сами системы внутренние, поэтому здесь свой код и вымышленные данные, а порядок работы тот же.
+
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://egorov-tech.github.io/meeting-tasks/"><img src="https://raw.githubusercontent.com/egorov-tech/meeting-tasks/main/docs/preview.png" alt="Экран «Поручения из встреч»: задачи и расшифровка рядом" /></a>
-<h3>Поручения из встреч</h3>
-Модель находит в разговоре поручения, код сверяет цитаты и сроки, спорное решает человек.<br /><br />
-<a href="https://egorov-tech.github.io/meeting-tasks/">Демо</a>, <a href="https://github.com/egorov-tech/meeting-tasks">код</a>. Python, FastAPI, JavaScript
+<a href="https://egorov-tech.github.io/prolet/"><img src="https://raw.githubusercontent.com/egorov-tech/prolet/main/docs/home.png" alt="Пролёт: главная директора с решениями и сроками" /></a>
+<h3>Пролёт: ERP для завода</h3>
+Изделие идёт по бирке с QR через цех, контроль, отгрузку и акт. Директор видит, что держит работу.<br /><br />
+<a href="https://egorov-tech.github.io/prolet/">Демо</a>, <a href="https://github.com/egorov-tech/prolet">код</a>. Nuxt 4, TypeScript
 </td>
+<td width="50%" valign="top">
+<a href="https://egorov-tech.github.io/otmetka/"><img src="https://raw.githubusercontent.com/egorov-tech/otmetka/main/docs/line.png" alt="Отметка: линия трубопровода и состояние каждого стыка" /></a>
+<h3>Отметка: контроль стройки</h3>
+Генподрядчик видит открытые работы и у кого они стоят. Трубопровод ведут по стыкам до испытания.<br /><br />
+<a href="https://egorov-tech.github.io/otmetka/">Демо</a>, <a href="https://github.com/egorov-tech/otmetka">код</a>. Nuxt 4, TypeScript
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://egorov-tech.github.io/wardex-frontend/"><img src="https://raw.githubusercontent.com/egorov-tech/wardex-frontend/main/docs/desktop.webp" alt="Первый экран демо подписки: тариф и сцена из ста пластин" /></a>
 <h3>Интерфейс подписки</h3>
 Демо сайта моего сервиса: тарифы, тестовая оплата, кабинет. Повторное уведомление об оплате не продлевает срок дважды.<br /><br />
 <a href="https://egorov-tech.github.io/wardex-frontend/">Демо</a>, <a href="https://github.com/egorov-tech/wardex-frontend">код</a>. JavaScript, WebGL2, Python
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<a href="https://egorov-tech.github.io/gallera/"><img src="https://raw.githubusercontent.com/egorov-tech/gallera/main/docs/screenshots/desktop.png" alt="Gallera: мозаика горных снимков" /></a>
-<h3>Gallera</h3>
-Архив фотоколлекций: поиск, просмотр с клавиатуры, ссылка с выбранным фильтром.<br /><br />
-<a href="https://egorov-tech.github.io/gallera/">Демо</a>, <a href="https://github.com/egorov-tech/gallera">код</a>. React, Feature-Sliced Design
-</td>
-<td width="50%" valign="top">
-<a href="https://egorov-tech.github.io/sonora/"><img src="https://raw.githubusercontent.com/egorov-tech/sonora/main/docs/screenshots/desktop.png" alt="Sonora: подборка «Ночь» и плеер" /></a>
-<h3>Sonora</h3>
-Музыкальный плеер: подборки по настроению, очередь, свои плейлисты. Быстрое переключение треков не ломает воспроизведение.<br /><br />
-<a href="https://egorov-tech.github.io/sonora/">Демо</a>, <a href="https://github.com/egorov-tech/sonora">код</a>. React, TypeScript, MobX
+<a href="https://egorov-tech.github.io/meeting-tasks/"><img src="https://raw.githubusercontent.com/egorov-tech/meeting-tasks/main/docs/preview.png" alt="Экран «Поручения из встреч»: задачи и расшифровка рядом" /></a>
+<h3>Поручения из встреч</h3>
+Модель находит в разговоре поручения, код сверяет цитаты и сроки, спорное решает человек.<br /><br />
+<a href="https://egorov-tech.github.io/meeting-tasks/">Демо</a>, <a href="https://github.com/egorov-tech/meeting-tasks">код</a>. Python, FastAPI, JavaScript
 </td>
 </tr>
 </table>
 
-Ещё два проекта:
+Ещё проекты:
 
 - **Магазин чая.** Дизайн-система и вёрстка: поиск с опечатками, фасовки, корзина, пункты выдачи. Готовится к запуску. [Демо](https://egorov-tech.github.io/teaboom-home/)
+- **Gallera.** Архив фотоколлекций: поиск, просмотр с клавиатуры, ссылка с выбранным фильтром. React. [Демо](https://egorov-tech.github.io/gallera/), [код](https://github.com/egorov-tech/gallera)
+- **Sonora.** Музыкальный плеер: подборки, очередь, свои плейлисты. React, TypeScript, MobX. [Демо](https://egorov-tech.github.io/sonora/), [код](https://github.com/egorov-tech/sonora)
 - **Pulse.** Лента технических статей с темами, поиском и избранным на Vue 3. [Демо](https://egorov-tech.github.io/pulse/), [код](https://github.com/egorov-tech/pulse)
 
 ## Чем работаю

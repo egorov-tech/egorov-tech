@@ -10,6 +10,10 @@ I used to be a production engineer. I then spent over three years building inter
 
 ## Projects
 
+Prolet and Otmetka grew out of real work: the ERP above and a pilot for an industrial construction contractor. Those systems are internal, so the demos use their own code and made-up data but follow the same workflow.
+
+- **Prolet.** ERP for a steel structures plant: QR tags, quality control, shipments, acceptance acts, director approvals. [Demo](https://egorov-tech.github.io/prolet/), [code](https://github.com/egorov-tech/prolet). Nuxt 4, TypeScript
+- **Otmetka.** Construction tracking for a general contractor: what work is open now, who is holding it, pipeline joints from welding to pressure test. [Demo](https://egorov-tech.github.io/otmetka/), [code](https://github.com/egorov-tech/otmetka). Nuxt 4, TypeScript
 - **Meeting Tasks.** A model finds action items in a transcript, code checks quotes and deadlines, a person decides the unclear ones. [Demo](https://egorov-tech.github.io/meeting-tasks/), [code](https://github.com/egorov-tech/meeting-tasks). Python, FastAPI, JavaScript
 - **Subscription interface.** Demo of my own service's website: plans, test payment, account page. A repeated payment notification never extends the plan twice. [Demo](https://egorov-tech.github.io/wardex-frontend/), [code](https://github.com/egorov-tech/wardex-frontend). JavaScript, WebGL2, Python
 - **Gallera.** A photo archive with search, a keyboard-friendly viewer and shareable filter links. [Demo](https://egorov-tech.github.io/gallera/), [code](https://github.com/egorov-tech/gallera). React, Feature-Sliced Design
