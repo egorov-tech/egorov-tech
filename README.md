@@ -29,22 +29,23 @@ Product Engineer, AI-first разработка. Санкт-Петербург, 
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://egorov-tech.github.io/loma-air/ac-repair/tucson-az/"><img src="https://raw.githubusercontent.com/egorov-tech/loma-air/main/docs/parts.jpg" alt="Loma Air: кондиционер разобран на детали, у каждой своя цена" /></a>
+<h3>Loma Air: лендинг с 3D с нуля</h3>
+Начиналось с обычного ТЗ на страницу ремонта кондиционеров. Я разобрал сильные сайты и собрал такую, какой она должна быть в идеале: агрегат разбирается, симптом ведёт к детали, цене и заявке.<br /><br />
+<a href="https://egorov-tech.github.io/loma-air/ac-repair/tucson-az/">Демо</a>, <a href="https://github.com/egorov-tech/loma-air/blob/main/README.ru.md">история и код</a>. Astro, three.js, TypeScript
+</td>
+<td width="50%" valign="top">
 <a href="https://egorov-tech.github.io/wardex-frontend/"><img src="https://raw.githubusercontent.com/egorov-tech/wardex-frontend/main/docs/desktop.webp" alt="Первый экран демо подписки: тариф и сцена из ста пластин" /></a>
 <h3>Интерфейс подписки</h3>
 Демо сайта моего сервиса: тарифы, тестовая оплата, кабинет. Повторное уведомление об оплате не продлевает срок дважды.<br /><br />
 <a href="https://egorov-tech.github.io/wardex-frontend/">Демо</a>, <a href="https://github.com/egorov-tech/wardex-frontend">код</a>. JavaScript, WebGL2, Python
-</td>
-<td width="50%" valign="top">
-<a href="https://egorov-tech.github.io/meeting-tasks/"><img src="https://raw.githubusercontent.com/egorov-tech/meeting-tasks/main/docs/preview.png" alt="Экран «Поручения из встреч»: задачи и расшифровка рядом" /></a>
-<h3>Поручения из встреч</h3>
-Модель находит в разговоре поручения, код сверяет цитаты и сроки, спорное решает человек.<br /><br />
-<a href="https://egorov-tech.github.io/meeting-tasks/">Демо</a>, <a href="https://github.com/egorov-tech/meeting-tasks">код</a>. Python, FastAPI, JavaScript
 </td>
 </tr>
 </table>
 
 Ещё проекты:
 
+- **Поручения из встреч.** Модель находит в разговоре поручения, код сверяет цитаты и сроки, спорное решает человек. Python, FastAPI. [Демо](https://egorov-tech.github.io/meeting-tasks/), [код](https://github.com/egorov-tech/meeting-tasks)
 - **Магазин чая.** Дизайн-система и вёрстка: поиск с опечатками, фасовки, корзина, пункты выдачи. Готовится к запуску. [Демо](https://egorov-tech.github.io/teaboom-home/)
 - **Gallera.** Архив фотоколлекций: поиск, просмотр с клавиатуры, ссылка с выбранным фильтром. React. [Демо](https://egorov-tech.github.io/gallera/), [код](https://github.com/egorov-tech/gallera)
 - **Sonora.** Музыкальный плеер: подборки, очередь, свои плейлисты. React, TypeScript, MobX. [Демо](https://egorov-tech.github.io/sonora/), [код](https://github.com/egorov-tech/sonora)
@@ -52,9 +53,9 @@ Product Engineer, AI-first разработка. Санкт-Петербург, 
 
 ## Чем работаю
 
-HTML, SCSS, JavaScript, TypeScript, React, Vue, Nuxt, REST API, Playwright. В своих проектах ещё Python, PostgreSQL и Docker.
+HTML, SCSS, JavaScript, TypeScript, React, Vue, Nuxt, Astro, three.js, REST API, Playwright. В своих проектах ещё Python, PostgreSQL и Docker.
 
-Claude Code и Codex использую как рабочие инструменты: ставлю задачу и критерии приёмки, читаю изменения, проверяю сценарии тестами и в браузере. Как модель работает внутри приложения, видно в [meeting-tasks](https://github.com/egorov-tech/meeting-tasks).
+Claude Code и Codex использую как рабочие инструменты: ставлю задачу и критерии приёмки, читаю изменения, проверяю сценарии тестами и в браузере.
 
 ## Связь
 
