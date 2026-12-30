@@ -10,7 +10,7 @@ Product Engineer, AI-first разработка. Санкт-Петербург, 
 
 ## Проекты
 
-«Пролёт» и «Отметка» выросли из рабочих систем: ERP для производства и пилота у генподрядчика промышленной стройки. Сами системы внутренние, поэтому здесь свой код и вымышленные данные, а порядок работы тот же. У каждого есть разбор процесса с ролями и критериями приёмки: [Пролёт](https://github.com/egorov-tech/prolet/blob/main/docs/process.md), [Отметка](https://github.com/egorov-tech/otmetka/blob/main/docs/process.md).
+«Пролёт», «Отметка» и «Номерок» выросли из рабочих систем: ERP для производства, пилота у генподрядчика промышленной стройки и моего сервиса с платными подписками. Названия и данные вымышлены, порядок работы тот же. У каждого есть разбор процесса с ролями и критериями приёмки: [Пролёт](https://github.com/egorov-tech/prolet/blob/main/docs/process.md), [Отметка](https://github.com/egorov-tech/otmetka/blob/main/docs/process.md).
 
 <table>
 <tr>
@@ -35,10 +35,10 @@ Product Engineer, AI-first разработка. Санкт-Петербург, 
 <a href="https://egorov-tech.github.io/loma-air/ac-repair/tucson-az/">Демо</a>, <a href="https://github.com/egorov-tech/loma-air/blob/main/README.ru.md">история и код</a>. Astro, three.js, TypeScript
 </td>
 <td width="50%" valign="top">
-<a href="https://egorov-tech.github.io/wardex-frontend/"><img src="https://raw.githubusercontent.com/egorov-tech/wardex-frontend/main/docs/desktop.webp" alt="Первый экран демо подписки: тариф и сцена из ста пластин" /></a>
-<h3>Интерфейс подписки</h3>
-Демо сайта моего сервиса: тарифы, тестовая оплата, кабинет. Повторное уведомление об оплате не продлевает срок дважды.<br /><br />
-<a href="https://egorov-tech.github.io/wardex-frontend/">Демо</a>, <a href="https://github.com/egorov-tech/wardex-frontend">код</a>. JavaScript, WebGL2, Python
+<a href="https://egorov-tech.github.io/nomerok/"><img src="https://raw.githubusercontent.com/egorov-tech/nomerok/main/docs/desktop.webp" alt="Номерок: тариф и сцена из ста пронумерованных пластин" /></a>
+<h3>Номерок: сервис по подписке</h3>
+Хранилище файлов на сто мест: тарифы, тестовая оплата, кабинет, бот и Mini App. Повторное уведомление об оплате не продлевает срок дважды.<br /><br />
+<a href="https://egorov-tech.github.io/nomerok/">Демо</a>, <a href="https://github.com/egorov-tech/nomerok">код</a>. JavaScript, WebGL2, Python
 </td>
 </tr>
 </table>

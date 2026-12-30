@@ -10,12 +10,12 @@ I used to be a production engineer. I then spent over three years building inter
 
 ## Projects
 
-Prolet and Otmetka grew out of real work: the ERP above and a pilot for an industrial construction contractor. Those systems are internal, so the demos use their own code and made-up data but follow the same workflow.
+Prolet, Otmetka and Nomerok grew out of real work: the ERP above, a pilot for an industrial construction contractor and my own paid subscription service. Names and data are made up, the workflow is the same.
 
 - **Prolet.** ERP for a steel structures plant: QR tags, quality control, shipments, acceptance acts, director approvals. [Demo](https://egorov-tech.github.io/prolet/), [code](https://github.com/egorov-tech/prolet). Nuxt 4, TypeScript
 - **Otmetka.** Construction tracking for a general contractor: what work is open now, who is holding it, pipeline joints from welding to pressure test. [Demo](https://egorov-tech.github.io/otmetka/), [code](https://github.com/egorov-tech/otmetka). Nuxt 4, TypeScript
 - **Loma Air.** A landing page with a 3D air conditioner, built from scratch. It began as an ordinary freelance brief; I studied strong product sites and rebuilt the page the way it should be. The unit comes apart, a symptom leads to the part, its price and a booking form. [Demo](https://egorov-tech.github.io/loma-air/ac-repair/tucson-az/), [code](https://github.com/egorov-tech/loma-air). Astro, three.js, TypeScript
-- **Subscription interface.** Demo of my own service's website: plans, test payment, account page. A repeated payment notification never extends the plan twice. [Demo](https://egorov-tech.github.io/wardex-frontend/), [code](https://github.com/egorov-tech/wardex-frontend). JavaScript, WebGL2, Python
+- **Nomerok.** Subscription service with a hundred numbered places: plans, test payment, account page, Telegram bot and Mini App. A repeated payment notification never extends the plan twice. [Demo](https://egorov-tech.github.io/nomerok/), [code](https://github.com/egorov-tech/nomerok). JavaScript, WebGL2, Python
 - **Meeting Tasks.** A model finds action items in a transcript, code checks quotes and deadlines, a person decides the unclear ones. [Demo](https://egorov-tech.github.io/meeting-tasks/), [code](https://github.com/egorov-tech/meeting-tasks). Python, FastAPI, JavaScript
 - **Gallera.** A photo archive with search, a keyboard-friendly viewer and shareable filter links. [Demo](https://egorov-tech.github.io/gallera/), [code](https://github.com/egorov-tech/gallera). React, Feature-Sliced Design
 - **Sonora.** A music player with mood selections, a queue and playlists. Fast track switching does not break playback. [Demo](https://egorov-tech.github.io/sonora/), [code](https://github.com/egorov-tech/sonora). React, TypeScript, MobX
