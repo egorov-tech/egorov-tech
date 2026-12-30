@@ -8,11 +8,11 @@ Together with a project manager I am moving a manufacturer from spreadsheets to 
 
 I also run my own SaaS with paid subscriptions: 23 days from the first commit to connected payments. For a client I am building an online tea store, from the design system to the move to a new server.
 
-Before software I spent 2.5 years as a production and technical documentation engineer. I then spent over three years building interfaces at TutorPlace, Weeek and a web studio. At TutorPlace I was a lead specialist and mentor on the web production team and cut a typical landing page from 1–2 days to 3–4 hours.
+Before software I spent almost three years in industry, first in technical support, then as a production and technical documentation engineer. I then spent over three years building interfaces at TutorPlace, Weeek and a web studio. At TutorPlace I was a lead specialist and mentor on the web production team and cut a typical landing page from 1–2 days to 3–4 hours.
 
 ## Projects
 
-Prolet, Otmetka and Nomerok grew out of real work: the ERP above, a pilot for an industrial construction contractor and my own paid subscription service. Names and data are made up, the workflow is the same.
+Prolet, Otmetka and Nomerok grew out of real work: the ERP above, a construction tracking system whose demo a general contractor is reviewing and my own paid subscription service. Names and data are made up, the workflow is the same.
 
 - **Prolet.** ERP for a steel structures plant: QR tags, quality control, shipments, acceptance acts, director approvals. [Demo](https://egorov-tech.github.io/prolet/), [code](https://github.com/egorov-tech/prolet). Nuxt 4, TypeScript
 - **Otmetka.** Construction tracking for a general contractor: what work is open now, who is holding it, pipeline joints from welding to pressure test. [Demo](https://egorov-tech.github.io/otmetka/), [code](https://github.com/egorov-tech/otmetka). Nuxt 4, TypeScript
