@@ -1,12 +1,14 @@
 # Artem Egorov
 
-Product Engineer, AI-first development. Saint Petersburg, Russia. Remote, hybrid or on-site in the city. [Русский](README.md)
+Product Engineer: ERP, process automation, AI adoption. Saint Petersburg, Russia. Remote, hybrid or on-site in the city. [Русский](README.md)
 
-I turn manual workflows into web products. I learn how people work today, then design, build, launch and support the solution. I write code with Claude Code and Codex and take responsibility for the result.
+I find manual work in a company and turn it into a system people use every day. I study the process with the staff, design, write code, launch and support. I work with Claude Code and Codex and take responsibility for the result.
 
-I currently work with a project manager on an ERP for a manufacturer, with 85 employees in the system and daily use, and run my own paid subscription service.
+Together with a project manager I am moving a manufacturer from spreadsheets to a single ERP. I gather requirements from the shop floor, procurement and the warehouse, design screens, develop and launch. The system has 85 employees and is used every day. We moved over 220,000 work log records from Excel.
 
-I used to be a production engineer. I then spent over three years building interfaces at TutorPlace, Weeek and a web studio. At TutorPlace I was a lead specialist and mentor on the web production team.
+I also run my own SaaS product with paid subscriptions: 23 days from the first commit to connected payments.
+
+Before software I spent 2.5 years as a production and technical documentation engineer. I then spent over three years building interfaces at TutorPlace, Weeek and a web studio. At TutorPlace I was a lead specialist and mentor on the web production team and cut a typical landing page from 1–2 days to 3–4 hours.
 
 ## Projects
 
@@ -26,7 +28,7 @@ Loma Air is in English, the other interfaces are in Russian.
 
 ## Tools
 
-HTML, SCSS, JavaScript, TypeScript, React, Vue, Nuxt, Astro, three.js, REST APIs, Playwright. Python, PostgreSQL and Docker in my own projects.
+Requirements gathering, process mapping, technical specifications. TypeScript, Vue, Nuxt, React, JavaScript, REST APIs, Playwright, HTML, SCSS, Astro, three.js. Python, PostgreSQL and Docker in my own projects.
 
 I use Claude Code and Codex as working tools: I set the task and acceptance criteria, read the changes, then check key flows with tests and in the browser.
 
