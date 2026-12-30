@@ -2,11 +2,11 @@
 
 Product Engineer: ERP, process automation, AI adoption. Saint Petersburg, Russia. Remote, hybrid or on-site in the city. [Русский](README.md)
 
-I find manual work in a company and turn it into a system people use every day. I study the process with the staff, design, write code, launch and support. I work with Claude Code and Codex and take responsibility for the result.
+I turn a company's manual work into a system people use every day. I cover the whole path: requirements, process, screens, code, launch, support. I work with Claude Code and Codex and take responsibility for the result.
 
 Together with a project manager I am moving a manufacturer from spreadsheets to a single ERP. I gather requirements from the shop floor, procurement and the warehouse, design screens, develop and launch. The system has 85 employees and is used every day. We moved over 220,000 work log records from Excel.
 
-I also run my own SaaS product with paid subscriptions: 23 days from the first commit to connected payments.
+I also run my own SaaS with paid subscriptions: 23 days from the first commit to connected payments. For a client I am building an online tea store, from the design system to the move to a new server.
 
 Before software I spent 2.5 years as a production and technical documentation engineer. I then spent over three years building interfaces at TutorPlace, Weeek and a web studio. At TutorPlace I was a lead specialist and mentor on the web production team and cut a typical landing page from 1–2 days to 3–4 hours.
 
