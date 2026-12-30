@@ -8,7 +8,7 @@ Together with a project manager I am moving a manufacturer from spreadsheets to 
 
 I also run my own SaaS with paid subscriptions: 23 days from the first commit to connected payments. For a client I am building an online tea store, from the design system to the move to a new server.
 
-Before software I spent almost three years in industry, first in technical support, then as a production and technical documentation engineer. I then spent over three years building interfaces at TutorPlace, Weeek and a web studio. At TutorPlace I was a lead specialist and mentor on the web production team and cut a typical landing page from 1–2 days to 3–4 hours.
+Before software I spent almost three years in industry, first in technical support, then as a production and technical documentation engineer, including the Yamal LNG site in Sabetta. I used to compile as-built documentation by hand, now I build a system for it. I then spent over three years building interfaces at TutorPlace, Weeek and a web studio. At TutorPlace I was a lead specialist and mentor on the web production team and cut a typical landing page from 1–2 days to 3–4 hours.
 
 ## Projects
 
